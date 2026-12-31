@@ -1,4 +1,4 @@
-<p align="center"><img src="/fordham_bioinformatics/bioinformatics_venn_diagram.jpg" height="250" width="250"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/josebarbamontoya/fordham_bioinformatics/main/bioinformatics_venn_diagram.jpg" height="250" width="250"></p>
 
 # Fordham University — CISC-6500-L01/GRAD-4999-L20 Bioinformatics Course
 * ### Materials for the Fordham University course: CISC-6500-L01/GRAD-4999-L20 Bioinformatics
